@@ -1,5 +1,7 @@
 # Taller 1: Modelado de Proceso del Cliente con BPMN
 
+## Andrés Ricaurte - Juan Ardila - Juan Restrepo
+
 ## Objetivo
 Modelar un proceso de negocio real del cliente utilizando la notación BPMN, identificando eventos, actividades, decisiones (gateways), actores involucrados y puntos críticos del flujo.
 
