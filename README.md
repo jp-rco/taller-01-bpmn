@@ -14,13 +14,20 @@ El proceso de agendamiento es fundamental para garantizar una atención eficient
 **Agendamiento de Citas Médicas**
 
 - Actor principal: Paciente
-- Flujo: Selección de especialidad → Médico → Fecha → Confirmación
+- Flujo: Solicitud de cita → Selección de especialidad → Tipo de atención → Médico → Fecha → Validación de disponibilidad → Confirmación
 - Interacciones: Sistema de citas, base de datos, notificaciones por correo o SMS
 
+## Proceso modelado - Cliente real 
+**Proceso pedido de helado de yogurt**
+
+- Actor principal: Cliente
+- Flujo: Selección de tipo de helado → Tamaño → Toppings → Salsas → Validación de reglas → Verificación de disponibilidad → Cálculo de precio → Pago (aprobado/rechazado) → Preparación → Entrega
+- Interacciones: Sistema/POS, validación de reglas, verificación de disponibilidad de insumos, generación de orden de preparación, procesamiento de pago y notificación de estado del pedido
+
 ## Herramientas utilizadas
-- draw.io
+- Lucidchart
 - BPMN 2.0
 
 ## Contenido del repositorio
-- `/clase`: modelo BPMN trabajado en clase y notas
+- `/clase`: modelo BPMN trabajado en clase e informe
 - `/entrega`: modelo final aplicado al cliente real, informe y referencias
